@@ -1,0 +1,284 @@
+
+@charset "UTF-8";
+@import url(reset.css);
+
+.journey {
+    width: 100%;
+    min-height: 100vh;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: #f0f0ec;
+    color: #252525;
+    padding: 45px 7%;
+}
+
+/* HEADER */
+
+.journey-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #888;
+}
+
+/* TITLE */
+
+.journey-title {
+    position: absolute;
+    top: 10%;
+    left: 7%;
+    z-index: 3;
+}
+.journey-title h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 5vw, 68px);
+    color: #c5a44e;
+    font-style: italic;
+}
+.journey-title p {
+    margin-top: 18px;
+    font-size: 12px;
+    line-height: 1.9;
+    color: #888;
+    
+}
+
+/* CURVED PATH */
+
+.journey-path {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* FOOTPRINTS */
+.footprints {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+    overflow: hidden;
+}
+.footprint {
+    position: absolute;
+    width: 10px;
+    height: 19px;
+    border-radius: 55% 45% 45% 55%;
+    background: #77766d;
+    opacity: .25;
+    transform-origin: center;
+}
+.footprint::before {
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: #77766d;
+    border-radius: 50%;
+    top: -3px;
+    left: 1px;
+}
+/* CAREER STAGE */
+
+.career-stage {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+}
+.stage {
+    position: absolute;
+    cursor: pointer;
+    width: 180px;
+    transition: transform .5s ease;
+}
+.stage > span { 
+    font-family: Georgia, serif;
+    font-size: 10px;
+    color: #a18b5c;
+    letter-spacing: 1px;
+}
+.stage h3 {
+    font-size: 18px;
+    margin: 8px 0;
+    font-weight: 600;
+}
+.stage-card {
+    width: 190px;
+    padding: 16px;
+    background: rgba(255,255,255,.85);
+    border: 1px solid #ddd9cf;
+    box-shadow: 3px 5px 15px rgba(0,0,0,.06);
+    transform: rotate(-3deg);
+    opacity: .78;
+    transition: .5s ease;
+}
+.stage:nth-child(even) .stage-card {
+    transform: rotate(3deg);
+}
+.stage-card h4 {
+    font-family: Georgia, serif;
+    font-size: 13px;
+    color: #a58b4d;
+    margin-bottom: 10px;
+}
+.stage-card p {
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.stage-card ul {
+    font-size: 10px;
+    line-height: 1.9;
+    color: #777;
+}
+.stage-card li::before {
+    content: "— ";
+    color: #b49b60;
+}
+
+/* HOVER */
+.stage:hover {
+    z-index: 10;
+    transform: translateY(-8px);
+}
+.stage:hover .stage-card {
+    opacity: 1;
+    transform: rotate(0) scale(1.08);
+    box-shadow: 8px 15px 30px rgba(0,0,0,.13);
+}
+
+/* POSITION */
+.stage01 {
+    left: 10%;
+    top: 30%;
+}
+.stage02 {
+    left: 28%;
+    top: 56%;
+}
+.stage03 {
+    left: 53%;
+    top: 15%;
+}
+.stage04 {
+    left: 72%;
+    top: 42%;
+}
+.stage05 {
+    left: 52%;
+    top: 65%;
+}
+
+/* FOOTER */
+.journey-bottom {
+  position: absolute;
+  left: 7%;
+  right: 7%;
+  bottom: 35px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-top: 1px solid #d5d0c6;
+  padding-top: 18px;
+
+  font-size: 10px;
+  letter-spacing: 1px;
+  z-index: 5; /* 링크 메인화살표*/
+  color: #888;
+}
+
+  .journey-bottom > span {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+  /* 메인으로 돌아가기 링크 */
+  .return_main {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #333;
+    transition: color .4s ease;
+}
+.return_main strong { font-weight: 500;}
+
+/* 화살표 */
+.return_arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 35px;
+  height: 35px;
+
+  border: 1px solid #555;
+  border-radius: 50%;
+
+  transition: .4s ease;
+}
+.return_main:hover { color: #e7d6a1;}
+.return_main:hover .return_arrow {
+    transform: rotate(45deg);
+    background: #e7d6a1;
+    color: #111;
+    border-color: #e7d6a1;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .stage { width: 160px;}
+    .stage-card { width: 160px;}
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+    .journey {
+        height: auto;
+        min-height: 100vh;
+        padding: 35px 22px;
+        overflow: hidden;
+    }
+    .journey-title {
+        position: relative;
+        top: auto;
+        left: auto;
+        margin: 70px 0 55px;
+    }
+    .journey-path { display: none;}
+    .career-stage {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+    .stage {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        padding-left: 25px;
+    }
+    .stage-card {
+        width: 100%;
+        transform: none;
+        opacity: 1;
+    }
+    .stage:hover .stage-card {transform: none;}
+    .journey-bottom {
+        position: relative;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        margin-top: 60px;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PORTFOLIO - Profile</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/sub01.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <script src="js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/js01.js" defer></script>
+</head>
+<body>
+<main class="profile_page">
+  <!-- PROFILE INTRO -->
+  <section class="profile_intro">
+      <!-- 아래에 먼저 나타날 소개 화면 -->
+      <div class="intro_content">
+          <div class="intro_left">
+              <p class="intro_label">ABOUT ME / 2026</p>
+              <h1>
+                  HELLO,<br>
+                  I'M HYE JEONG.
+              </h1>
+              <p class="intro_text">
+                  새로운 시각으로 생각하고<br>
+                  작은 디테일까지 고민하며<br>
+                  더 나은 디자인을 만들어 갑니다.
+              </p>
+          </div>
+          <div class="intro_right">
+              <div class="info_item">
+                  <span>PROFILE</span>
+                  <p>전혜정</p>
+              </div>
+              <div class="info_item">
+                  <span>EDUCATION</span>
+                  <p>
+                    한국방송통신대학교 금융회계학과 졸업 <br>
+                    UI/UX 웹퍼블리싱 수료
+                  </p>
+              </div>
+              <div class="info_item">
+                  <span>EXPERIENCE</span>
+                  <p>
+                    다양한 경험
+                    금융권 · 이커머스 운영 실무
+                  </p>
+              </div>
+              <div class="info_item">
+                  <span>SKILLS</span>
+                  <p>HTML · CSS · JavaScript · Figma</p>
+              </div>
+          </div>
+          <div class="intro_bottom">
+              <span>THINK DIFFERENTLY.</span>
+              <a href="#" class="next_link"> MY JOURNEY ↓</a>
+              <span>DISCOVER THE NEW.</span>
+          </div>
+      </div>
+      <!-- 프로필 이미지 레이어 -->
+      <div class="profile_cover">
+          <div class="profile_image">
+              <img src="img/profile_main.png" alt="Profile">
+          </div>
+          <div class="profile_cover_text">
+              <p>CREATIVE PORTFOLIO / 2026</p>
+              <h2>
+                  WHO<br>
+                  AM I?
+              </h2>
+              <span class="hover_guide">
+                  HOVER TO DISCOVER
+              </span>
+          </div>
+      </div>
+  </section>
+  <!-- NEXT SECTION -->
+  <section class="career_next" id="career">
+      <div class="career_heading">
+          <p>MY JOURNEY / 01</p>
+          <h2>
+            EVERY STEP<br>
+            HAS A STORY.
+          </h2>
+        <a href="resume.html" class="journey_link">
+          <span class="journey_text">나의 경험과 성장의 발자취</span>
+          <span class="journey_arrow">↗</span>
+          <span class="journey_line"></span>
+        </a>
+      </div>
+      <!-- 여기에 발자국 경력 페이지 -->
+  </section>
+  <section class="qna pt-5 px-4"> 
+      <h4 class="my-3"> Q&A</h4>
+      <div class="accordion" id="qna-wrap">
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#collapse01" 
+            aria-controls="collapse01">
+              1. 자랑이 있나요?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse " id="collapse01" data-bs-parent="#qna-wrap" >
+            <div class="accordion-body">
+              금융권과 이커머스 현장에서 약 9년간 일하며 익힌 '꼼꼼함'과 '책임감 '이 가장 큰 자랑입니다. 새로운 업무를 맡아도 메모와 프로세스 정리를 통해 빠르게 적응하고, 끝까지 반틈없이 마무리합니다.
+              
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#collapse02" 
+            aria-controls="collapse02">
+              2. 취미가?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse " id="collapse02" data-bs-parent="#qna-wrap" >
+            <div class="accordion-body">
+              10년째 식물을 정성껏 키우고 있고, 평소에는 웨이트 트레이닝이나 활동적인 운동으로 체력을 관리하는 편입니다. 정적인 취미와 활동적인 움직임 모두 즐기며 한 번 시작한 일은 꾸준히 이어갑니다.
+          </div>
+        </div>
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" 
+              data-bs-toggle="collapse" 
+              data-bs-target="#collapse03" 
+              aria-controls="collapse03">
+                3. 관심사
+              </button>
+            </h2>
+            <div class="accordion-collapse collapse " id="collapse03" data-bs-parent="#qna-wrap" >
+              <div class="accordion-body">
+                이커머스 운영을 하면서 '화면 구조와 동선이 사용자 경험에 얼마나 큰 영향을 주는지' 몸소 느꼈습니다. 요즘은 누구나 편하게 쓸 수 있는 반응형 웹 UI/UX와 웹표준을 지키는 깔끔한 마크업에 가장 관심이 많습니다.
+              </div>
+          </div>  
+        </div>
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#collapse04" 
+            aria-controls="collapse04">
+              4. 할수있는거
+            </button>
+          </h2>
+            <div class="accordion-collapse collapse " id="collapse04" data-bs-parent="#qna-wrap" >
+              <div class="accordion-body">
+                • 웹퍼블리싱: HTML, CSS, JavaScript 기반 반응형 웹 구현 및 Figma UI 설계
+                • 이커머스·데이터: 사방넷 오픈마켓 상품·재고 운영, 매출 정산 및 엑셀(함수) 관리
+                • 협업·문서: 금융·쇼핑몰 실무 9년에서 다진 유관부서 소통과 정확한 문서 검증
+              </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-2">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" 
+              data-bs-toggle="collapse" 
+              data-bs-target="#collapse05" 
+              aria-controls="collapse05">
+                5.동기
+              </button>
+            </h2>
+            <div class="accordion-collapse collapse " id="collapse05" data-bs-parent="#qna-wrap" >
+              <div class="accordion-body">
+                온라인 쇼핑몰 MD로 일하며 웹서비스를 '운영'해 보니, 이제는 그 화면을 '직접 구현'하는 사람이 되고 싶다는 목표가 생겼습니다. 기존 실무 감각에 웹퍼블리싱 기술을 더해 현업에 바로 도움이 되는 실무자로 성장하고자 합니다.
+              </div>
+          </div>
+        </div>
+        <div class="accordion-item mb-2">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" 
+              data-bs-toggle="collapse" 
+              data-bs-target="#collapse06" 
+              aria-controls="collapse06">
+              6. 하고싶은 말
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse " id="collapse06" data-bs-parent="#qna-wrap" >
+            <div class="accordion-body">
+              퍼블리셔로서는 새로운 출발이지만, 9년간 현장에서 다진 책임감과 협업 태도는 이미 준비된 신입입니다. 믿고 맡길 수 있고 함께 일하기 편한 동료로 빠르게 팀에 기여하겠습니다!
+            </div>
+          </div>
+        </div>   
+    </section>
+</main>
+</body>
+</html>
